@@ -1,0 +1,13 @@
+# Packaged skill files (generated from source, not tracked)
+*.skill
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
