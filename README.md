@@ -12,6 +12,7 @@ Skills are `.skill` files (packaged folders containing a `SKILL.md`) that Claude
 |-------|---------|----------|----------------|
 | `company_feature_concept` | Generates branded, cited feature concept slides for job applications | "Build a feature concept slide for [company]" | Job Search |
 | `resume_generator` | Generates ATS-optimized, one-page PDF resumes tailored to a job description | "Generate a resume for [job/company]" | Job Search |
+| `cover_letter_skill` | Generates a matched, single-page cover letter alongside the resume for a given job description | "Write a cover letter for [job/company]" | Job Search |
 
 ## Installation
 
@@ -31,7 +32,9 @@ ai_skills/
 ├── .gitignore
 ├── company_feature_concept/
 │   └── SKILL.md
-└── resume_generator/
+├── resume_generator/
+│   └── SKILL.md
+└── cover_letter_skill/
     └── SKILL.md
 ```
 
